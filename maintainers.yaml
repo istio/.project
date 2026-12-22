@@ -9,57 +9,63 @@ maintainers:
     teams:
       - name: "maintainers"
         members:
-          - craigbox
-          - rcernich
-          - irisdingbj
-          - howardjohn
-          - kfaseela
-          - justinpettit
-          - hzxuzhonghu
-          - therealmitchconnors
-          - louiscryan
-          - linsun
-          - ericvn
-          - ramaraochavali
-          - jacob-delgado
-          - stevenctl
-          - lei-tang
-          - costinm
-          - zirain
           - andream12345
-          - dgn
-          - dhawton
-          - didier-grelin
-          - fjglira
-          - hanxiaop
-          - jaellio
-          - jjtischer
-          - jwendell
-          - kebe7jun
-          - keithmattix
-          - kyessenov
-          - Stevenjin8
-          - my-git9
-          - pmerrison
-          - windsonsea
-          - wilsonwu
-          - Xunzhuo
-          - krinkinmu
           - Andygol
           - Arhell
           - blancobrenden
           - calikonur
+          - costinm
+          - craigbox
+          - dgn
+          - dhawton
+          - didier-grelin
+          - ericdbishop
+          - ericvn
+          - fjglira
+          - grnmeira
+          - hanxiaop
+          - howardjohn
+          - hzxuzhonghu
+          - iandvt
           - ilrudie
+          - irisdingbj
+          - jack4it
+          - jacob-delgado
+          - jaellio
+          - jgreeer
+          - jjtischer
           - josunect
+          - justinpettit
+          - jwendell
+          - kebe7jun
+          - keithmattix
+          - kfaseela
+          - krinkinmu
+          - kyessenov
+          - lei-tang
+          - linsun
+          - louiscryan
           - mkralik3
+          - my-git9
+          - nrfox
+          - nshankar13
           - PetrMc
+          - pmerrison
           - psbrar99
+          - ramaraochavali
+          - rcernich
           - sridhargaddam
           - sschepens
-          - yannuil
-          - jack4it
+          - stevenctl
+          - Stevenjin8
+          - therealmitchconnors
           - tjons
+          - wilsonwu
+          - windsonsea
+          - Xunzhuo
+          - yannuil
           - ZackButcher
+          - zirain
       # Unmanaged teams: teams with "managed: false" are tracked in this
       # file for documentation but are excluded from CNCF resource
       # provisioning (mailing lists, service desk, Copilot seats, etc).
